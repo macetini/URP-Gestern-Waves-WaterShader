@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  version: 9
+  version: 10
 --- !u!21 &2100000
 Material:
   serializedVersion: 8
@@ -25,7 +25,8 @@ Material:
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
-  m_InvalidKeywords: []
+  m_InvalidKeywords:
+  - _EMISSION
   m_LightmapFlags: 2
   m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 0
@@ -106,6 +107,8 @@ Material:
     - _GlintMaskTiling: 5
     - _GlitterIntensity: 1
     - _GlitterSharpness: 100
+    - _NormalMap_1_SpeedFactor: 1
+    - _NormalMap_2_SpeedFactor: 1
     - _QueueControl: 0
     - _QueueOffset: 0
     - _ReflectionIntensity: 0.001
@@ -127,7 +130,9 @@ Material:
     - _DisplacedUV: {r: 0, g: 0, b: 0, a: 0}
     - _FoamColor: {r: 1, g: 1, b: 1, a: 0}
     - _NormalMap_1_ScrollSpeed: {r: 0.1, g: 0.1, b: 0.1, a: 0.1}
+    - _NormalMap_1_Speed: {r: 1, g: 1, b: 1, a: 1}
     - _NormalMap_2_ScrollSpeed: {r: 0.1, g: 0.1, b: 0.1, a: 0.1}
+    - _NormalMap_2_Speed: {r: 1, g: 1, b: 1, a: 1}
     - _SSColor: {r: 0, g: 0.6501589, b: 1, a: 1}
     - _ShallowColor: {r: 0, g: 0, b: 0, a: 0}
     - _SurfaceColor: {r: 0, g: 0, b: 1, a: 0}
